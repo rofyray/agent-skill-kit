@@ -83,6 +83,8 @@ For a rewrite, compare the result with the source. Confirm that names, numbers, 
 
 ## Verify the final prose
 
+For a selected Smart Brevity edit, read only the subject and opening as the intended recipient. What changed for them? If they must act, can they find the action and timing? Then compare the whole piece with the source, especially any line that carries the author's warmth, a material exception, or uncertainty about the outcome.
+
 Reread the final artifact itself and confirm:
 
 - No em dash appears in generated or revised prose.

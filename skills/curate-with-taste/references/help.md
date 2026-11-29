@@ -21,6 +21,8 @@ It treats taste as context-dependent curation. It can recommend and explain, but
 
 Modes are natural-language hints, not slash commands. The user can name one or simply describe the outcome.
 
+Smart Brevity is an optional approach in Write and Inspect. Ask for it by name. Specify visible Axios-style cues if you want them, or ask for a natural note in your own voice. In Inspect you receive editorial findings. In Write you receive the finished piece.
+
 ## Start here
 
 For `inspect` or `write`, provide the prose or topic and any important audience, purpose, voice, length, or factual constraints. For `critique`, provide the artifact or options plus what you and the intended audience seem to like or dislike. For `workshop`, describe what you are creating and the decision you need to make. For `calibrate`, share several liked and disliked examples or prior selections with brief reasons.
@@ -31,8 +33,8 @@ A rough starting point is enough. The skill asks only for missing context that w
 
 | Mode | Starter | Another example |
 | --- | --- | --- |
-| `inspect` | `Inspect this launch announcement for AI slop tells without rewriting it.` | `Review this page for middle-dot separators, comma-tail headings, repeated negative contrasts, automatic triads, and places where my voice disappears.` |
-| `write` | `Rewrite this email in my direct, warm voice with no em dashes, ornamental middle dots, or comma-tail headings.` | `Draft a founder update for skeptical customers using these facts and this voice sample. Keep the prose natural and specific.` |
+| `inspect` | `Inspect this launch announcement for AI slop tells without rewriting it.` | `Inspect our board email using Smart Brevity. Where does the decision get buried?` |
+| `write` | `Rewrite this email in my direct, warm voice with no em dashes, ornamental middle dots, or comma-tail headings.` | `Use Smart Brevity for this team update. Keep it sounding like me and skip the section labels.` |
 | `critique` | `Critique these homepage options using my reaction and the audience feedback.` | `Compare these presentation openings and explain whether each problem is taste, craft, or audience fit.` |
 | `workshop` | `Workshop a homepage hero with me and pause before selecting a direction.` | `Guide me through the full better workflow for this product announcement, including a genuinely different second exploration.` |
 | `calibrate` | `Build a taste profile from these examples I love and hate.` | `Update my writing taste profile using the edits I accepted, the ones I rejected, and the campaign feedback.` |

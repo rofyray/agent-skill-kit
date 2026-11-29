@@ -6,4 +6,16 @@ https://blog.ravi-mehta.com/p/taste-is-a-skill-not-a-gift
 
 The article influenced the skill's treatment of taste as audience-aware curation, its distinction between taste and craft, its creator/audience critique matrix, and its human-led creative workflow.
 
+Jim VandeHei, Mike Allen, and Roy Schwartz
+"Smart Brevity: The Power of Saying More with Less"
+https://www.smartbrevity.com/book
+
+Axios HQ and Smart Brevity, public editorial guides
+https://www.smartbrevity.com/checklist
+https://axioshq.com/hubfs/Solutions-and-Support-Resources/Smart%20Brevity%20Checklist.pdf
+https://axioshq.com/hubfs/smart-brevity-101.pdf
+https://axioshq.com/smart-brevity
+
+These sources informed the optional approach to choosing a lead for a specific reader, explaining its consequence, and offering further detail. The worked examples were written for this skill.
+
 The skill instructions, examples, and implementation are original to Agent Skill Kit. No article text or images are included. No endorsement is implied.

@@ -1,0 +1,11 @@
+Chrome for Developers, WebMCP guides
+https://developer.chrome.com/docs/ai/webmcp
+Conceptual sources for browser tool registration, form behavior and evaluation. The collection and other examples in this package are independently written.
+
+Web Machine Learning Community Group, WebMCP draft
+https://webmachinelearning.github.io/webmcp/
+Source for browser capability scope and the distinction between a proposal and shipping behavior.
+
+Jeremy Howard, The llms.txt file
+https://llmstxt.org/
+Source for curated, scoped indexes and Markdown alternative discovery.

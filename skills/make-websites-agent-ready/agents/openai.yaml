@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Websites Agent-Ready"
+  short_description: "Build and verify agent-ready sites and web apps"
+  default_prompt: "Make this website or web app usable by AI agents. Identify its key visitor tasks, implement the appropriate content and WebMCP layers, and verify the results."

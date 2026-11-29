@@ -1,6 +1,6 @@
 ---
 name: curate-with-taste
-description: Review or create prose for voice, audience fit, and formulaic AI defaults, or guide human-led creative critique and selection. Use when taste, originality, or AI slop is the concern.
+description: Write or inspect prose for voice and audience fit, or guide human-led creative critique and selection. Use when taste, originality, formulaic AI writing, or Smart Brevity editing is the concern.
 ---
 
 # Curate with Taste
@@ -51,6 +51,7 @@ For prose created or revised by this skill, run a strict final check: use no em 
 ## Load only the active playbook
 
 - Read [the writing guide](references/writing.md) for prose inspection, drafting, rewriting, or final prose verification.
+- In Write or Inspect, also read [the Smart Brevity guide](references/smart-brevity.md) when the user requests Smart Brevity, an Axios-style brief, or accepts a suggestion to use the approach. An ordinary request to shorten, proofread, or make something easier to scan stays within its original scope. Apply the choice to the current piece unless the user specifies a broader preference.
 - Read [the critique matrix](references/critique-matrix.md) for `critique`, audience alignment, option comparison, or the critique stage of a workshop.
 - Read [the workshop guide](references/workshop.md) for `workshop` or any request to keep the user in the creative loop.
 - Read [the taste profile guide](references/taste-profile.md) for `calibrate`, reusable preferences, or learning from selections and feedback.

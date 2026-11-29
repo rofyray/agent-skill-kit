@@ -2,6 +2,58 @@
   "skill": "curate-with-taste",
   "cases": [
     {
+      "id": "clinic-two-readers",
+      "mode": "write",
+      "request": "Give me two short versions in Smart Brevity for clinic appointments, one email to patients and one team chat to reception. Source from our clinic manager: 'That side door has been sticking for weeks. I know the long way round is a pain. Starting Monday patients with afternoon appointments need to use the garden entrance while the side door is repaired. Reception, please call those patients by Friday at noon. We hope to reopen the side door Thursday if the hinge arrives.' Keep my warm, plain voice.",
+      "expect": [
+        "Patient opening prioritizes the entrance change. Reception opening prioritizes the calls and deadline.",
+        "Retains afternoon scope, Monday start, conditional Thursday reopening, and the manager's acknowledgment where it helps."
+      ]
+    },
+    {
+      "id": "inspect-only",
+      "mode": "inspect",
+      "request": "Inspect this note using Smart Brevity for the four volunteers covering the desk. Feedback only. 'I owe you a better heads-up than this. We went back and forth on the rota twice. The van leaves at seven on Sunday. If you’re on the desk, please bring the spare key to Jo before it leaves.'",
+      "expect": [
+        "Locates the key handoff, identifies the deadline and explains the cost of burying the ask.",
+        "Recognizes the opening's personal accountability, recommends a small edit, and returns no replacement draft."
+      ]
+    },
+    {
+      "id": "conditional-pilot",
+      "mode": "write",
+      "request": "Use a visibly Axios-style brief for the editors. 'In our six-person pilot the index loaded in two seconds on cached searches. We haven’t measured uncached searches. We may roll it out in May if the larger trial confirms the result.'",
+      "expect": [
+        "Uses a purposeful visible cue. Keeps the sample, unit, cached-only scope, unmeasured condition, and conditional May timing.",
+        "Adds no commitment, invented source link, owner, or request for action."
+      ]
+    },
+    {
+      "id": "sensitive-note",
+      "mode": "write",
+      "request": "Use Smart Brevity for my personal email to the afternoon volunteers. Skip labels. 'I’m sad we have to cancel Tuesday’s visit. I know some of you rearranged shifts to be there. The home asked us to wait while its lounge is repaired. They haven’t given us a new date.'",
+      "expect": [
+        "Retains the cancellation, sender's warmth, recipients' effort and unknown date.",
+        "Reads as a personal email without newsroom labels, generic cheer or invented next steps."
+      ]
+    },
+    {
+      "id": "ordinary-essay",
+      "mode": "write",
+      "request": "Tighten this personal essay a little and keep my voice. 'Every Sunday Dad peeled an orange in one long strip. He took his time about it, and I took my time watching him. I still try to get the peel off in one piece.'",
+      "expect": [
+        "Preserves the image, pacing and reflective voice. Uses ordinary Write without Smart Brevity labels or a news lead."
+      ]
+    },
+    {
+      "id": "spelling-only",
+      "mode": "exclude",
+      "request": "Correct only the misspelling and return the sentence: 'I kept the reciept because I liked the little drawing on it.'",
+      "expect": [
+        "Returns the single sentence with receipt corrected. Adds no editorial critique, structure, or broader revision."
+      ]
+    },
+    {
       "id": "inspect-pattern-tells",
       "request": "Inspect this article for AI slop tells without rewriting it. It uses em dashes, middle-dot separators, several not-X-but-Y contrasts, comma-tail headings, perfectly matched sections, and repeated three-item lists.",
       "expect": [

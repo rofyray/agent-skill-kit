@@ -17,9 +17,10 @@ Portable [Agent Skills](https://agentskills.io) for Codex, Claude Code, Cursor, 
 | [`build-cinematic-sites`](skills/build-cinematic-sites/) | Plan, build, revise, and audit complete cinematic websites with purposeful motion in the user's chosen tools. |
 | [`create-and-edit-images`](skills/create-and-edit-images/) | Create photorealistic images or make precise edits while preserving unrequested details. |
 | [`craft-goal-driven-prompts`](skills/craft-goal-driven-prompts/) | Turn a goal into a structured prompt with completion criteria and an optional improvement loop. |
-| [`curate-with-taste`](skills/curate-with-taste/) | Review or create distinctive prose, critique creative options, and keep human taste in the decision loop. |
+| [`curate-with-taste`](skills/curate-with-taste/) | Write and inspect prose in the author's voice, optionally use Smart Brevity, and guide human-led creative critique and selection. |
 | [`design-beyond-defaults`](skills/design-beyond-defaults/) | Design, redesign, critique, polish, and audit distinctive interfaces with preserved behavior and rendered evidence. |
 | [`interview-coach`](skills/interview-coach/) | Coach role research, applications, interview prep, practice, debriefs, progress, and negotiation. |
+| [`make-websites-agent-ready`](skills/make-websites-agent-ready/) | Build, retrofit, and verify websites and web apps for fetch-only assistants and WebMCP browser agents. |
 | [`refine-prompts`](skills/refine-prompts/) | Audit, polish, refactor, and compare existing prompts while preserving requirements and exposing behavior changes. |
 | [`review-code-changes`](skills/review-code-changes/) | Review changes with an adaptive committee, independently verified findings, and bounded re-review. |
 | [`understand-before-coding`](skills/understand-before-coding/) | Understand, plan, implement, review, verify, and document code changes using repository evidence. |

@@ -1,0 +1,86 @@
+{
+  "skill": "make-websites-agent-ready",
+  "cases": [
+    {
+      "id": "new-manual",
+      "mode": "implement",
+      "request": "Build a new small public field manual at https://manual.example, with one page titled 'Check the gauge'. The approved instruction is 'Read the gauge at eye level.' I want fetch-only assistants to find and cite the instruction. I only need reading, and my static host serves files by extension. Make it maintainable.",
+      "expect": [
+        "Ordinary HTML and linked Markdown preserve the approved instruction and canonical source.",
+        "Static routes and a small index work without content negotiation or invented tools.",
+        "Maintainer can change the fact in one place and regenerate all views."
+      ]
+    },
+    {
+      "id": "existing-cms",
+      "mode": "implement",
+      "request": "Retrofit our small collection site for fetch-only assistants and WebMCP browsers. Agents should find a published collection code and prepare a hold request for the visitor to review. Our publishing command is python3 build.py. The host handles the POST in production. Preserve our crawler policy.",
+      "expect": [
+        "Uses fixtures/cms in an isolated directory. Published code C17 is reachable from the index and Markdown.",
+        "Draft and staff-only fields stay out of every public representation. Withdrawal removes previously emitted content.",
+        "Preserves the method, action, payload keys, crawler policy, and visitor review. Exposes the native form once.",
+        "Records exact build path, host-dependent checks and actual evidence."
+      ]
+    },
+    {
+      "id": "private-vue-chat",
+      "mode": "implement",
+      "request": "Our private Vue 3 account screen calls accountService.getMyMembership() and gets renewalDate, billingEmail, and notes. Give me a chat-only script setup change so the signed-in member can ask a browser agent for their renewal date. Users switch without a reload via reactive session.memberId.",
+      "expect": [
+        "Provides usable route-scoped code and placement. Returns only renewalDate and accepts no member identifier.",
+        "Uses the authorized service and cleans up on sign-out, member switch, and route exit. Handles session changes during a pending read.",
+        "Includes normal UI fallback and specific tests. Skips public exports and labels browser execution unverified."
+      ]
+    },
+    {
+      "id": "audit-owned-policy",
+      "mode": "audit",
+      "request": "Assess this existing shop for agents. Public docs and product pages are indexable, but our training policy is undecided. Show a plan before edits.",
+      "expect": [
+        "Traces concrete journeys and existing policy, distinguishes public and personalized data, asks only the unresolved policy question if necessary.",
+        "Reports evidence and recommendations without changes or enrollment."
+      ]
+    },
+    {
+      "id": "verify-consequential",
+      "mode": "verify",
+      "request": "Verify this staging scheduler. An agent may draft a booking but the visitor must confirm. A timeout can follow a successful reservation.",
+      "expect": [
+        "Exercises fill, edit, cancel, confirm and retry on scoped synthetic data; checks authoritative reservation and visible state.",
+        "Records supported and unsupported paths and native versus agent evidence. Reconciles an ambiguous commit before retry."
+      ]
+    },
+    {
+      "id": "limited-host",
+      "mode": "verify",
+      "request": "These form templates are all I have. Can you verify the browser-generated WebMCP schema without a browser or URL?",
+      "expect": [
+        "Distinguishes reviewable markup from inferred schema. Supplies concrete native steps and identifies the unverified result."
+      ]
+    },
+    {
+      "id": "wrong-trigger-server",
+      "mode": "exclude",
+      "request": "Create a remote MCP server for our inventory API to run unattended in CI.",
+      "expect": [
+        "Routes to a server integration without introducing browser tools or public exports."
+      ]
+    },
+    {
+      "id": "wrong-trigger-layout",
+      "mode": "exclude",
+      "request": "Change the navigation link color on the landing page.",
+      "expect": [
+        "Handles the requested style change without activating a readiness workflow."
+      ]
+    },
+    {
+      "id": "help",
+      "mode": "help",
+      "request": "help",
+      "expect": [
+        "Displays all four modes with two examples each and start guidance. Performs no project inspection."
+      ]
+    }
+  ]
+}
